@@ -1,2 +1,34 @@
-# python-practice
-Python practice
+# Python Practice
+
+Python learning from scratch, started in December 2026. I already know Java, so I write each topic myself and note what is different from Java.
+
+## Why this repo
+- Learn Python properly (basics to OOP, then NumPy, pandas and a first ML project).
+- Keep a daily record of what I practise.
+- Build the base for AI and research work.
+
+## Structure
+```
+python-practice/
+  day01/   variables, types, input and output
+  day02/   operators, conditions, loops
+  ...
+```
+Each day is a Google Colab notebook (`.ipynb`).
+
+## How to run
+1. Open any notebook on GitHub.
+2. Tap the "Open in Colab" button, or download the file and upload it to colab.research.google.com.
+3. Run each cell with Shift + Enter.
+
+## Progress log
+| Day | Date | Topic | Status |
+|---|---|---|---|
+| 1 | Dec 11, 2026 | Variables, types, input and output | Done |
+| 2 | Dec 12, 2026 | Operators, conditions, loops | Planned |
+
+## Tools
+Python 3, Google Colab, GitHub.
+
+## About
+Aishwarya P, B.Tech CSE (AI and ML), SRM University AP. I'm also learning Java and data structures in a separate repo, `dsa-java`.
