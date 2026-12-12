@@ -25,7 +25,7 @@ Each day is a Google Colab notebook (`.ipynb`).
 | Day | Date | Topic | Status |
 |---|---|---|---|
 | 1 | Dec 11, 2026 | Variables, types, input and output | Done |
-| 2 | Dec 12, 2026 | Operators, conditions, loops | Planned |
+| 2 | Dec 12, 2026 | Operators, conditions, loops | Done |
 
 ## Tools
 Python 3, Google Colab, GitHub.
