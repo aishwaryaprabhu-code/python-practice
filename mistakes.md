@@ -34,7 +34,25 @@ I write one entry a day: what went wrong, what I learned, and what to revise.
 - Supervised learning (classification and regression), unsupervised (clustering), reinforcement (reward).
 
 **Revise:** loops and FizzBuzz again on Dec 19.
+
 -------------------------------------------------------------------------------------------------------
+## Day 3 - Dec 13: Functions, Kaggle first look
+**Mistakes / confusion**
+- Everything in Python Day 3 went fine, except returning two values at once. My function printed `(8, 12)` and I did not understand why.
+- Kaggle: first looked at "Your Datasets" instead of the public Datasets page. The new layout has Datasets under Data Hub.
+- Kaggle: the side panel hid the output path, so I closed the panel to read it.
+
+**Learned**
+- A function starts with `def` and ends its first line with a colon.
+- `return` sends a value back. Without it, the function gives back `None`.
+- A function can return more than one value. Python packs them into a tuple like `(8, 12)`, and I unpack them with `area, perimeter = rectangle(4, 2)`.
+- A variable made inside a function (local) cannot be used outside it.
+- pandas: `pd.read_csv()` loads a table. `df.head()`, `df.shape`, `df.columns` and `df.info()` show what is inside before I build a model.
+- Titanic data: `Survived` is the label (classification), `Age` is a float with missing values.
+
+**Revise:** functions and multiple return values again on Dec 20.
+--------------------------------------------------------------------------------------
+
 ## Rules to remember
 1. Python names use lowercase with underscores.
 2. `input()` gives text, so convert it.
