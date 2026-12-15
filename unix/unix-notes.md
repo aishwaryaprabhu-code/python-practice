@@ -113,7 +113,6 @@ head -n 3 titanic.csv
 wc -l titanic.csv
 grep -c female titanic.csv
 ```
-- (write what each one showed, in your own words)
 
 **Next:** pipes `|` and redirection `>` and `>>`.
 
