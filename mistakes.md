@@ -52,6 +52,21 @@ I write one entry a day: what went wrong, what I learned, and what to revise.
 
 **Revise:** functions and multiple return values again on Dec 20.
 --------------------------------------------------------------------------------------
+## Day 4 - Dec 14: Lists, tuples, sets, dictionaries
+**Mistakes / confusion**
+- Wondered where arrays are in Python. A list does the job of a Java array, and NumPy arrays come later for maths and AI.
+
+**Learned**
+- List `[ ]` (ordered, can change), tuple `( )` (ordered, cannot change), set `{ }` (unique, no order), dictionary `{key: value}` (look up by key).
+- Slicing is `[start:stop:step]` and the stop is not included. `[::-1]` reverses.
+- `b = a` does not copy a list. Use `a.copy()`.
+- `x = x.sort()` makes `x` equal to `None`. `sort()` changes the list in place.
+- `d.get(key, 0)` counts without a KeyError. A set removes duplicates and checks "have I seen this?" fast.
+- Python collections match Java: list = ArrayList, set = HashSet, dictionary = HashMap.
+
+**Revise:** exercises 4, 5 and 10 again on Dec 21.
+
+----------------------------------------------------------------------------------------
 
 ## Rules to remember
 1. Python names use lowercase with underscores.
