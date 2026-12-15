@@ -67,7 +67,17 @@ I write one entry a day: what went wrong, what I learned, and what to revise.
 **Revise:** exercises 4, 5 and 10 again on Dec 21.
 
 ----------------------------------------------------------------------------------------
+## Day 5 - Dec 15: Strings and file handling
+**Mistakes / confusion**
+- that " " and ' '  doesn't matter in python
 
+**Learned**
+- Strings are immutable, and their methods return new strings.
+- `split()` makes a list, and `join()` makes a string.
+- File modes: `'r'` read, `'w'` write (erases first), `'a'` append. I use `with open(...)` so the file closes itself.
+
+**Revise:** exercises 4, 6 and 8 on Dec 22.
+-------------------------------------------------------------------------------------------
 ## Rules to remember
 1. Python names use lowercase with underscores.
 2. `input()` gives text, so convert it.
