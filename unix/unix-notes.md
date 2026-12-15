@@ -24,7 +24,7 @@ Unix is a family of operating systems from the 1970s. **Linux** is a free system
 
 - **Absolute path** starts with `/` (like `/workspaces/dsa-java`). **Relative path** starts from where I am (like `Leetcode`).
 - **Tab** auto-completes a name. The **up arrow** repeats the last command.
-
+------------------------------------------------------------------------------------
 ## Day 2: Files and folders (Dec 12)
 
 | Command | What it does |
@@ -79,3 +79,41 @@ ls -R study
 
 ## Next
 Reading text (`cat`, `head`, `tail`, `grep`, `wc`), pipes and redirection, permissions, and running Python from the terminal.
+--------------------------------------------------------------------------------------
+## Day 3: Reading text (Dec 14)
+
+| Command | What it does |
+|---|---|
+| `cat file` | show the whole file |
+| `head -n 3 file` | show the first 3 lines |
+| `tail -n 3 file` | show the last 3 lines |
+| `wc -l file` | count lines (`-w` words, `-c` characters) |
+| `grep word file` | show lines that contain the word |
+| `grep -i word file` | ignore capital letters |
+| `grep -n word file` | also show line numbers |
+| `grep -v word file` | show lines that do not contain it |
+| `grep -c word file` | count the matching lines |
+
+**Why I use these:** to peek at, count and search big text and CSV files without opening them.
+
+**Practice I did**
+```
+printf "apple\nbanana\ncherry\napple pie\nBanana split\ndate\n" > fruits.txt
+head -n 2 fruits.txt
+tail -n 2 fruits.txt
+wc -l fruits.txt
+grep -i banana fruits.txt
+grep -c apple fruits.txt
+```
+Results: `apple banana`, `Banana split date`, `6`, `banana` and `Banana split`, `2`.
+
+**My own example (Titanic data):**
+```
+head -n 3 titanic.csv
+wc -l titanic.csv
+grep -c female titanic.csv
+```
+- (write what each one showed, in your own words)
+
+**Next:** pipes `|` and redirection `>` and `>>`.
+
