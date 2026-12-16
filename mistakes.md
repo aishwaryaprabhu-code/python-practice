@@ -1,4 +1,4 @@
-# My Mistakes Diary (Python, AI, Unix)
+# My Mistakes Diary (Python, Unix)
 
 I write one entry a day: what went wrong, what I learned, and what to revise.
 
@@ -78,6 +78,17 @@ I write one entry a day: what went wrong, what I learned, and what to revise.
 
 **Revise:** exercises 4, 6 and 8 on Dec 22.
 -------------------------------------------------------------------------------------------
+## Day 6 - Dec 16: Errors, modules, pip
+**Mistakes / confusion**
+- importing own module confused me.
+
+**Learned**
+- try / except / else / finally. Catch the specific error. The last line of an error message says what went wrong.
+- import, from ... import, and as. pip installs packages from PyPI.
+
+**Revise:** exercises 2 and 3 again on Dec 23.
+--------------------------------------------------------------------------------------------
+
 ## Rules to remember
 1. Python names use lowercase with underscores.
 2. `input()` gives text, so convert it.
