@@ -88,6 +88,17 @@ I write one entry a day: what went wrong, what I learned, and what to revise.
 
 **Revise:** exercises 2 and 3 again on Dec 23.
 --------------------------------------------------------------------------------------------
+# Day 7 - Dec 17: Classes and objects
+**Mistakes / confusion**
+- __init__, __eq__, __str__ confused me
+
+**Learned**
+- A class is a blueprint, an object is one thing made from it. `__init__` is the constructor, and `self` is the object.
+- `class Child(Parent)` inherits, and `super()` reaches the parent.
+- A name starting with `_` means 'do not touch directly'.
+
+**Revise:** exercises 3 and 4 again on Dec 24.
+------------------------------------------------------------------------------------------
 
 ## Rules to remember
 1. Python names use lowercase with underscores.
