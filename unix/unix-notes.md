@@ -115,4 +115,11 @@ grep -c female titanic.csv
 ```
 
 **Next:** pipes `|` and redirection `>` and `>>`.
-
+--------------------------------------------------------------------------
+# Day 4: Pipes and redirection (Dec 17)
+| Symbol or command | What it does |
+|---|---|
+| `>` and `>>` | send output to a file (replace, or add) |
+| `\|` | feed the output of one command into the next |
+| `sort`, `uniq -c` | sort lines, count groups (sort first) |
+| `cut -d',' -f2` | take a column from a CSV |
