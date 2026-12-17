@@ -30,6 +30,7 @@ Each day is a Google Colab notebook (`.ipynb`).
 | 4 | Dec 14. 2026 | collections | Done |
 | 5 | Dec 15, 2026 | Strings and file handling | Done |
 | 6 | Dec 16, 2026 | Errors, modules, pip | Done |
+| 7 | Dec 17, 2026 | OOP | Done |
 
 ## Tools
 Python 3, Google Colab, GitHub.
