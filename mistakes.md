@@ -99,6 +99,19 @@ I write one entry a day: what went wrong, what I learned, and what to revise.
 
 **Revise:** exercises 3 and 4 again on Dec 24.
 ------------------------------------------------------------------------------------------
+# Day 8 - Dec 18: NumPy
+**Mistakes / confusion**
+- the standardisation, scaling formula
+
+**Learned**
+- A NumPy array does maths on all its numbers at once (vectorisation). A list `* 2` repeats instead.
+- `shape`, slicing with `m[row, col]`, `m[:, 0]` for a column, masks to filter, `axis=0` for columns and `axis=1` for rows.
+- standardisation = (x - x.mean())/x.std()
+- scaling = (x - x.min()) / (x.max() - x.min())
+- Broadcasting stretches a smaller array to fit.
+
+**Revise:** exercises 2 and 5 again on Dec 25
+----------------------------------------------------------------------------------------------
 
 ## Rules to remember
 1. Python names use lowercase with underscores.
