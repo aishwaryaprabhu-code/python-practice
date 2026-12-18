@@ -123,3 +123,17 @@ grep -c female titanic.csv
 | `\|` | feed the output of one command into the next |
 | `sort`, `uniq -c` | sort lines, count groups (sort first) |
 | `cut -d',' -f2` | take a column from a CSV |
+
+**My own example**
+```
+touch f.txt
+echo 'aa/nbb/ncc/nBB/nAc/ndd' > f.txt
+echo 'abc' >> f.txt
+sort f.txt | wc -l f.txt
+sort f.txt | uniq -c | sort -nr
+cut -d',' -f2 f.txt
+ls > f.txt
+
+```
+
+ 
