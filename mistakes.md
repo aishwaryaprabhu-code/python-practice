@@ -112,6 +112,18 @@ I write one entry a day: what went wrong, what I learned, and what to revise.
 
 **Revise:** exercises 2 and 5 again on Dec 25
 ----------------------------------------------------------------------------------------------
+## Day 9 - Dec 19: pandas and Matplotlib (write this after you do it)
+**Mistakes / confusion**
+- evrything was fine but i shd do exercises again .
+
+**Learned**
+- A DataFrame is a table, and one column is a Series.
+- Filter with `df[(df['a'] > 1) & (df['b'] == 'x')]`: use `&` or `|`, and put each condition in brackets.
+- `isnull().sum()` finds gaps, `fillna()` fills them, `groupby()` compares groups, `value_counts()` counts values.
+- Charts: line for change, bar for groups, histogram for spread, scatter for two numbers. Always add a title and labels. 
+
+**Revise:** pandas steps 5 to 8 again on Dec 26.
+------------------------------------------------------------------------------------------
 
 ## Rules to remember
 1. Python names use lowercase with underscores.
