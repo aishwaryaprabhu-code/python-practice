@@ -112,7 +112,7 @@ I write one entry a day: what went wrong, what I learned, and what to revise.
 
 **Revise:** exercises 2 and 5 again on Dec 25
 ----------------------------------------------------------------------------------------------
-## Day 9 - Dec 19: pandas and Matplotlib (write this after you do it)
+## Day 9 - Dec 19: pandas and Matplotlib 
 **Mistakes / confusion**
 - evrything was fine but i shd do exercises again .
 
