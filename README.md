@@ -33,6 +33,7 @@ Each day is a Google Colab notebook (`.ipynb`).
 | 7 | Dec 17, 2026 | OOP | Done |
 | 8 | Dec 18, 2026 | numPy | Done |
 | 9 | Dec 19, 2026 | pandas, Matplotlib | Done |
+| 10 | Dec 21, 2026 | everyday tools | Done |
 
 ## Tools
 Python 3, Google Colab, GitHub.
