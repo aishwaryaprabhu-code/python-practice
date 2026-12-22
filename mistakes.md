@@ -124,6 +124,20 @@ I write one entry a day: what went wrong, what I learned, and what to revise.
 
 **Revise:** pandas steps 5 to 8 again on Dec 26.
 ------------------------------------------------------------------------------------------
+## Day 10 - Dec 21: The everyday tools
+**Mistakes / confusion**
+- zip(), enumerate() confused me
+
+**Learned**
+- `enumerate(list, start=1)` gives a counter and the item. `zip(a, b)` pairs two lists side by side. `dict(zip(keys, values))` builds a dictionary.
+- Comprehensions build a collection in one line: `[x * x for x in range(5) if x % 2 == 0]`.
+- `lambda s: s[1]` is a tiny nameless function. I use it as a sorting key: `sorted(students, key=lambda s: s[1])`.
+- `*args` collects extra inputs into a tuple, and `**kwargs` collects named ones into a dictionary. `first, *rest = [1, 2, 3]` unpacks a list.
+
+**Revise:** exercises 2 and 4 again on Dec 28.
+
+-------------------------------------------------------------------------------------------
+
 
 ## Rules to remember
 1. Python names use lowercase with underscores.
