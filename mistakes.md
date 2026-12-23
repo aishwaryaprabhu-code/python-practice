@@ -137,6 +137,50 @@ I write one entry a day: what went wrong, what I learned, and what to revise.
 **Revise:** exercises 2 and 4 again on Dec 28.
 
 -------------------------------------------------------------------------------------------
+## Day 11 - Dec 22: JSON and APIs
+
+**Mistakes / confusion**
+
+- Confused Python dictionaries with JSON format.
+- Needed clarification on how API responses are accessed.
+- Confused handling API errors and HTTP status codes.
+
+**Learned**
+
+- JSON (JavaScript Object Notation) is a format used to store and exchange data.
+- "json.dump()" writes Python data into a JSON file; "json.load()" reads it.
+- APIs allow different applications to communicate and exchange data.
+- "requests.get()" sends a GET request to an API.
+- "response.json()" converts the JSON response into Python data.
+- "response.status_code" gives the HTTP status code.
+- "raise_for_status()" raises an error for unsuccessful HTTP responses.
+- "try" and "except" help handle errors without crashing the program.
+
+**Revise:**
+
+Practise saving and reading JSON files, fetching GitHub API data, and handling API errors.
+----------------------------------------------------------------------------------
+## Day 12 - Dec 23: Seaborn
+
+**Mistakes / confusion**
+
+- "barplot()" and "countplot()" difference.
+- "histplot()" and "boxplot()" difference.
+
+**Learned**
+
+- Seaborn is built on Matplotlib and is used for data visualization.
+- "scatterplot()" shows relationships between two numerical variables.
+- "lineplot()" shows trends and changes.
+- "barplot()" compares numerical values across categories; "countplot()" counts categories.
+- "histplot()" shows data distribution; "boxplot()" helps identify potential outliers.
+- "heatmap()" visualizes correlations; "pairplot()" compares multiple numerical variables.
+- "hue" separates categories using different colours.
+
+**Revise:**
+
+Practise identifying which Seaborn plot to use for different datasets.
+-----------------------------------------------------------------------------------------
 
 
 ## Rules to remember
