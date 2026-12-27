@@ -38,6 +38,7 @@ Each day is a Google Colab notebook (`.ipynb`).
 | 12 | Dec 23, 2026 | Seaborn | Done |
 | 13 | Dec 25, 2026 | Python scripts, virtual environment, testing | Done |
 | 14 | Dec 26, 2026 | RegEx | Done |
+| 15 | Dec 27, 2026 | Counter, defaultdict, pathlib | Done | 
 ## Tools
 Python 3, Google Colab, GitHub.
 
